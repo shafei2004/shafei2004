@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mohamed El-Shafei, Flutter engineer">
+<style>
+.name{font:700 60px Georgia,'Times New Roman',serif;fill:#EEF2F1;letter-spacing:-1px}
+.sub{font:400 22px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
+.route{fill:none;stroke:#1FA58A;stroke-width:6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1500;animation:draw 2.4s ease-out .3s both}
+.end{fill:#F2B134;animation:pop .4s ease-out 2.6s both}
+@keyframes draw{from{stroke-dashoffset:1500}to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.route,.end{animation:none}}
+</style>
+<rect width="1200" height="340" rx="18" fill="#16313F"/>
+<path d="M700 0V70H800M960 0V50M470 340V320M780 340V280H860M1060 340V270H1120" fill="none" stroke="#21495A" stroke-width="3"/>
+<path class="route" d="M0 300H180V250H420V300H640V200H760V120H900V220H1020V90H1136"/>
+<circle class="end" cx="1136" cy="90" r="11"/>
+<text class="name" x="64" y="140">Mohamed El-Shafei</text>
+<text class="sub" x="66" y="186">Flutter engineer. I turn real problems into shipped apps.</text>
+</svg>

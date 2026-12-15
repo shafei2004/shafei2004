@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-label="Oops">
+  <rect x="1" y="1" width="438" height="218" rx="14" fill="#EEF2F1" stroke="#D3DEDB" stroke-width="2"/>
+  <text x="28" y="64" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#16313F">Oops</text>
+  <text x="28" y="104" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Offline trap-based mobile game</text>
+  <text x="28" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Worlds, levels and joystick controls</text>
+  <path d="M28 160H412" stroke="#D3DEDB" stroke-width="2"/>
+  <text x="28" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#12795F">Flutter, offline gameplay</text>
+  <path d="M310 42H390V80H350V118H390V145H330V178H400" fill="none" stroke="#2F6F8F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="310" cy="42" r="7" fill="#1FA58A"/>
+  <circle cx="400" cy="178" r="8" fill="#F2B134"/>
+</svg>

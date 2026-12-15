@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-label="Moanis">
+  <rect x="1" y="1" width="438" height="218" rx="14" fill="#EEF2F1" stroke="#D3DEDB" stroke-width="2"/>
+  <text x="28" y="64" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#16313F">Moanis</text>
+  <text x="28" y="104" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Islamic app with offline Quran reading</text>
+  <text x="28" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Wird, tasbeeh and daily content</text>
+  <path d="M28 160H412" stroke="#D3DEDB" stroke-width="2"/>
+  <text x="28" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#12795F">Quran, worship, offline access</text>
+  <path d="M326 150V104C326 72 350 50 374 50C398 50 422 72 422 104V150" fill="none" stroke="#1FA58A" stroke-width="5"/>
+  <path d="M342 150V108C342 84 357 68 374 68C391 68 406 84 406 108V150" fill="none" stroke="#2F6F8F" stroke-width="3"/>
+  <circle cx="374" cy="151" r="7" fill="#F2B134"/>
+</svg>
