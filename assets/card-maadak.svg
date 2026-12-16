@@ -1,14 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-label="Maadak">
-  <rect x="1" y="1" width="438" height="218" rx="14" fill="#EEF2F1" stroke="#D3DEDB" stroke-width="2"/>
-  <text x="28" y="64" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#16313F">Maadak</text>
-  <text x="28" y="104" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Booking system for users and admins</text>
-  <text x="28" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Places, services and booking management</text>
-  <path d="M28 160H412" stroke="#D3DEDB" stroke-width="2"/>
-  <text x="28" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#12795F">Firebase, bookings, notifications</text>
-  <g fill="#CBD8D5">
-    <circle cx="328" cy="49" r="7"/><circle cx="358" cy="49" r="7"/><circle cx="388" cy="49" r="7"/>
-    <circle cx="328" cy="79" r="7"/><circle cx="388" cy="79" r="7"/>
-    <circle cx="328" cy="109" r="7"/><circle cx="358" cy="109" r="7"/><circle cx="388" cy="109" r="7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260" role="img" aria-label="Maadak, booking system">
+  <style>
+    .title{font:700 36px Georgia,'Times New Roman',serif;fill:#EEF2F1}
+    .label{font:600 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .copy{font:400 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#BDCDCE}
+    .tech{font:600 12px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#D7E2E0}
+  </style>
+  <rect x="1" y="1" width="558" height="258" rx="20" fill="#102733" stroke="#355361" stroke-width="2"/>
+  <rect x="18" y="20" width="4" height="220" rx="2" fill="#1FA58A"/>
+  <text class="label" x="42" y="47" fill="#62D6B7">Booking platform / 05</text>
+  <text class="title" x="42" y="101">Maadak</text>
+  <text class="copy" x="42" y="137"><tspan x="42">Service discovery, booking</tspan><tspan x="42" dy="22">requests and admin review.</tspan></text>
+  <path d="M42 184H318" stroke="#355361" stroke-width="2"/>
+  <text class="tech" x="42" y="216">Flutter / Firebase / BLoC</text>
+  <rect x="342" y="20" width="198" height="220" rx="16" fill="#16313F"/>
+  <rect x="377" y="49" width="128" height="151" rx="12" fill="none" stroke="#416675" stroke-width="4"/>
+  <path d="M377 86H505" stroke="#1FA58A" stroke-width="4"/>
+  <path d="M397 70H452" stroke="#9FB8BF" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#416675">
+    <rect x="395" y="105" width="20" height="20" rx="5"/><rect x="431" y="105" width="20" height="20" rx="5"/>
+    <rect x="467" y="105" width="20" height="20" rx="5"/><rect x="395" y="141" width="20" height="20" rx="5"/>
+    <rect x="467" y="141" width="20" height="20" rx="5"/>
   </g>
-  <circle cx="358" cy="79" r="11" fill="#1FA58A"/>
+  <rect x="431" y="141" width="20" height="20" rx="5" fill="#1FA58A"/>
+  <path d="M435 151L440 156L448 146" fill="none" stroke="#EEF2F1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

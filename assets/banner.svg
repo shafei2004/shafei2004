@@ -1,17 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mohamed El-Shafei, Flutter engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Mohamed El-Shafei, Flutter engineer building mobile products">
 <style>
-.name{font:700 60px Georgia,'Times New Roman',serif;fill:#EEF2F1;letter-spacing:-1px}
-.sub{font:400 22px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
-.route{fill:none;stroke:#1FA58A;stroke-width:6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1500;animation:draw 2.4s ease-out .3s both}
+.name{font:700 58px Georgia,'Times New Roman',serif;fill:#EEF2F1;letter-spacing:-1px}
+.sub{font:400 21px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#C1D0D0}
+.eyebrow{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#62D6B7;letter-spacing:.4px}
+.detail{font:400 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
+.route{fill:none;stroke:#1FA58A;stroke-width:6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:900;animation:draw 2.4s ease-out .3s both}
 .end{fill:#F2B134;animation:pop .4s ease-out 2.6s both}
-@keyframes draw{from{stroke-dashoffset:1500}to{stroke-dashoffset:0}}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
 @keyframes pop{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.route,.end{animation:none}}
 </style>
-<rect width="1200" height="340" rx="18" fill="#16313F"/>
-<path d="M700 0V70H800M960 0V50M470 340V320M780 340V280H860M1060 340V270H1120" fill="none" stroke="#21495A" stroke-width="3"/>
-<path class="route" d="M0 300H180V250H420V300H640V200H760V120H900V220H1020V90H1136"/>
-<circle class="end" cx="1136" cy="90" r="11"/>
-<text class="name" x="64" y="140">Mohamed El-Shafei</text>
-<text class="sub" x="66" y="186">Flutter engineer. I turn real problems into shipped apps.</text>
+<rect width="1200" height="360" rx="22" fill="#102733"/>
+<rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#294A57" stroke-width="2"/>
+<rect x="64" y="62" width="58" height="4" rx="2" fill="#1FA58A"/>
+<text class="eyebrow" x="64" y="101">Flutter engineer / Minya, Egypt</text>
+<text class="name" x="64" y="177">Mohamed El-Shafei</text>
+<text class="sub" x="66" y="224">Building useful mobile products with Flutter</text>
+<text class="detail" x="66" y="269">Product engineering  /  Offline-first apps  /  AI integration</text>
+<rect x="725" y="48" width="410" height="264" rx="20" fill="#16313F" stroke="#315461" stroke-width="2"/>
+<text class="eyebrow" x="756" y="87">Selected projects</text>
+<path d="M756 111H1103" stroke="#315461" stroke-width="2"/>
+<path d="M756 253H1103" stroke="#315461" stroke-width="2"/>
+<path d="M772 218H830V170H894V222H962V153H1023V188H1083V124H1100" class="route"/>
+<circle cx="830" cy="170" r="5" fill="#EEF2F1"/>
+<circle cx="962" cy="153" r="5" fill="#EEF2F1"/>
+<circle class="end" cx="1100" cy="124" r="9"/>
+<text class="detail" x="756" y="286">Five products, one practical approach</text>
 </svg>

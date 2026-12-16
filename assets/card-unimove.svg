@@ -1,11 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-label="UniMove">
-  <rect x="1" y="1" width="438" height="218" rx="14" fill="#EEF2F1" stroke="#D3DEDB" stroke-width="2"/>
-  <text x="28" y="64" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#16313F">UniMove</text>
-  <text x="28" y="104" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">University transportation management</text>
-  <text x="28" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#46606B">Minia University graduation project</text>
-  <path d="M28 160H412" stroke="#D3DEDB" stroke-width="2"/>
-  <text x="28" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#12795F">University transport workflows</text>
-  <path d="M314 120C314 86 337 56 368 56C397 56 418 78 418 106C418 142 374 177 368 181C361 176 314 146 314 120Z" fill="none" stroke="#1FA58A" stroke-width="4"/>
-  <circle cx="368" cy="108" r="12" fill="none" stroke="#F2B134" stroke-width="5"/>
-  <path d="M310 157H338L348 145H387L399 157H421" fill="none" stroke="#2F6F8F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260" role="img" aria-label="UniMove, university transport and fleet management">
+  <style>
+    .title{font:700 36px Georgia,'Times New Roman',serif;fill:#EEF2F1}
+    .label{font:600 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .copy{font:400 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#BDCDCE}
+    .tech{font:600 12px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#D7E2E0}
+  </style>
+  <rect x="1" y="1" width="558" height="258" rx="20" fill="#102733" stroke="#355361" stroke-width="2"/>
+  <rect x="18" y="20" width="4" height="220" rx="2" fill="#2F6F8F"/>
+  <text class="label" x="42" y="47" fill="#78B8D3">Transport system / 04</text>
+  <text class="title" x="42" y="101">UniMove</text>
+  <text class="copy" x="42" y="137"><tspan x="42">Campus trips, fleet operations</tspan><tspan x="42" dy="22">and vehicle maintenance.</tspan></text>
+  <path d="M42 184H318" stroke="#355361" stroke-width="2"/>
+  <text class="tech" x="42" y="216">Flutter / Django REST / Supabase</text>
+  <rect x="342" y="20" width="198" height="220" rx="16" fill="#16313F"/>
+  <path d="M378 183C378 138 410 94 445 94C478 94 506 119 506 154C506 191 452 220 445 224C437 219 378 193 378 183Z" fill="none" stroke="#416675" stroke-width="4"/>
+  <path d="M390 183C390 146 417 111 445 111C472 111 495 132 495 160" fill="none" stroke="#1FA58A" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 9"/>
+  <circle cx="445" cy="153" r="13" fill="#102733" stroke="#F2B134" stroke-width="5"/>
+  <path d="M384 70H420L430 57H471L482 70H499V91H384Z" fill="#102733" stroke="#2F6F8F" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="411" cy="91" r="6" fill="#F2B134"/>
+  <circle cx="474" cy="91" r="6" fill="#F2B134"/>
 </svg>
