@@ -22,16 +22,32 @@ Always learning. Always building.
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><strong>01 / Mobile development</strong><br>Flutter · Dart · Responsive UI · Animations</td>
-    <td width="50%" valign="top"><strong>02 / Architecture</strong><br>Clean Architecture · MVVM · BLoC/Cubit · Provider · GetIt</td>
+    <th width="22%">Area</th>
+    <th width="78%">Tools and practices</th>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>03 / Backend</strong><br>Firebase · Supabase · REST APIs · Dio</td>
-    <td width="50%" valign="top"><strong>04 / Local data</strong><br>SQLite · Hive · SharedPreferences</td>
+    <td>Mobile</td>
+    <td>Flutter, Dart, responsive UI, animations</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>05 / AI and machine learning</strong><br>LLM APIs · Python · TensorFlow · PyTorch</td>
-    <td width="50%" valign="top"><strong>06 / Workflow</strong><br>Git · GitHub · Postman · Android Studio · VS Code</td>
+    <td>Architecture</td>
+    <td>Clean Architecture, MVVM, BLoC / Cubit, Provider, GetIt</td>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Firebase, Supabase, REST APIs, Dio</td>
+  </tr>
+  <tr>
+    <td>Local data</td>
+    <td>SQLite, Hive, SharedPreferences</td>
+  </tr>
+  <tr>
+    <td>AI exposure</td>
+    <td>LLM APIs, Python, TensorFlow, PyTorch</td>
+  </tr>
+  <tr>
+    <td>Workflow</td>
+    <td>Git, GitHub, Postman, Android Studio, VS Code</td>
   </tr>
 </table>
 
